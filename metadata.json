@@ -1,0 +1,6 @@
+{
+  "name": "Temir Yo'l Tycoon",
+  "description": "Oval temir yo'l bo'ylab poyezdlar harakatlanadigan, yuk tashish va sotishga asoslangan 2D arkada/tycoon o'yini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
